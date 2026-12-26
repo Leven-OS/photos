@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Photos
+Name[cs]=Fotky
+Comment=View and tidy up pictures
+Comment[cs]=Prohlížení a třídění obrázků
+Keywords=picture;image;rotate;crop;
+Keywords[cs]=obrázek;foto;otočit;oříznout;
+Icon=multimedia-photo-viewer
+Exec=leven-photos %U
+MimeType=image/jpeg;image/png;image/gif;image/webp;image/svg+xml;image/bmp;image/tiff;image/avif;image/heif;
+Categories=Qt;Graphics;Viewer;
+StartupNotify=true

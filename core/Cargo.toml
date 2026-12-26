@@ -1,0 +1,28 @@
+# SPDX-FileCopyrightText: 2026 Leven OS contributors
+# SPDX-License-Identifier: GPL-3.0-or-later
+[package]
+name = "leven-photos-core"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+cxx = "1"
+# WebP, TIFF and animated images; Qt reads JPEG and PNG faster
+image = { version = "0.25", default-features = false, features = ["gif", "webp", "tiff"] }
+kamadak-exif = "0.6"
+md5 = "0.8"
+libc = "0.2"
+unicode-normalization = "0.1"
+
+[build-dependencies]
+cxx-build = "1"
+
+[profile.release]
+debug = 1
+
+[workspace]
