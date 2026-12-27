@@ -78,9 +78,9 @@ Item {
         x: crop.spot.x + crop.cutout.x * crop.scaleFactor; y: crop.spot.y + crop.cutout.y * crop.scaleFactor
         width: crop.cutout.width * crop.scaleFactor; height: crop.cutout.height * crop.scaleFactor
         color: "transparent"
-        border { width: 1; color: Tokens.onFill }
-        Repeater { model: 2; Rectangle { required property int index; x: Math.round(decoration.width * (index + 1) / 3); width: 1; height: decoration.height; color: Qt.alpha(Tokens.onFill, 0.35) } }
-        Repeater { model: 2; Rectangle { required property int index; y: Math.round(decoration.height * (index + 1) / 3); height: 1; width: decoration.width; color: Qt.alpha(Tokens.onFill, 0.35) } }
+        border { width: 1; color: Tokens.fillText }
+        Repeater { model: 2; Rectangle { required property int index; x: Math.round(decoration.width * (index + 1) / 3); width: 1; height: decoration.height; color: Qt.alpha(Tokens.fillText, 0.35) } }
+        Repeater { model: 2; Rectangle { required property int index; y: Math.round(decoration.height * (index + 1) / 3); height: 1; width: decoration.width; color: Qt.alpha(Tokens.fillText, 0.35) } }
         Repeater {
             model: [[0, 0], [1, 0], [0, 1], [1, 1], [0.5, 0], [0.5, 1], [0, 0.5], [1, 0.5]]
             Rectangle {
@@ -90,7 +90,7 @@ Item {
                 width: corner ? 12 : modelData[0] === 0.5 ? 20 : 6; height: corner ? 12 : modelData[0] === 0.5 ? 6 : 20
                 x: modelData[0] * decoration.width - width / 2; y: modelData[1] * decoration.height - height / 2
                 radius: Math.min(width, height) / 2
-                color: Tokens.onFill
+                color: Tokens.fillText
                 border { width: 1; color: Qt.alpha(Tokens.shadow, 0.5) }
             }
         }
