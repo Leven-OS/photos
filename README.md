@@ -2,6 +2,8 @@
 
 Picture viewer with basic editing. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Photos](docs/screenshot.png)
+
 ## What it does
 - Overview and single picture, slideshow, full screen
 - Rotate, flip, crop, brightness and contrast, with undo
