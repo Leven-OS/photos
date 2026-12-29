@@ -1,0 +1,4 @@
+# Shows, edits and deletes pictures where the person keeps them
+--filesystem=host
+# Keeps the screen on during a slideshow
+--talk-name=org.freedesktop.ScreenSaver
